@@ -1,0 +1,75 @@
+{
+  "practice": {
+    "families": {
+      "email": {
+        "records": 30,
+        "leaves": 304,
+        "nulls": 23,
+        "computed": 210
+      },
+      "invoice": {
+        "records": 35,
+        "leaves": 414,
+        "nulls": 48,
+        "computed": 279
+      },
+      "statement": {
+        "records": 35,
+        "leaves": 448,
+        "nulls": 19,
+        "computed": 280
+      },
+      "call": {
+        "records": 15,
+        "leaves": 116,
+        "nulls": 8,
+        "computed": 74
+      },
+      "meeting": {
+        "records": 15,
+        "leaves": 421,
+        "nulls": 0
+      }
+    },
+    "computed": 843,
+    "paths": 441,
+    "descriptions": 42,
+    "ocr_computed": 559,
+    "ocr_descriptions": 24,
+    "ocr_leave_layout_out": {
+      "paths": 352,
+      "descriptions": 559
+    },
+    "gold_replay": {
+      "leaf_value_em": 100.0,
+      "value_token_f1": 100.0,
+      "schema_compliance": 100.0,
+      "hier_path_recall": 100.0,
+      "path_set_f1": 100.0,
+      "type_precision": 92.84747998162634,
+      "strict_json_em": 100.0,
+      "quality": 98.97821142594661
+    }
+  },
+  "reference_fit": {
+    "excluded": [
+      "LFM2-350M-Extract"
+    ],
+    "weights": [
+      0.15576412521344873,
+      0.6760279448448324,
+      0.16820792994171885
+    ],
+    "max_residual_pp": 0.038008201577696354,
+    "loo_min": [
+      0.15556094430435832,
+      0.6757350847512741,
+      0.16814829575502643
+    ],
+    "loo_max": [
+      0.15603133240626255,
+      0.6762405613449045,
+      0.1682610107025322
+    ]
+  }
+}

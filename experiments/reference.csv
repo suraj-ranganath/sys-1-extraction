@@ -1,0 +1,12 @@
+model,overall_value,text,image,audio
+Gemini 4 Neon,89.8,100.0,99.3,42.2
+Interfaze-1,86.2,99.8,94.4,40.7
+Claude Opus 5.5,84.6,95.7,93.7,37.8
+Cloudflare/clairic,59.4,77.8,63.8,24.6
+Interfaze-1.1-Lite,64.6,97.0,63.5,39.0
+NuExtract-2.0-8B,38.9,45.3,41.4,22.7
+LFM2-1.2B-Extract,14.6,27.1,13.3,8.4
+liquid/d1.2,32.0,32.0,37.5,9.9
+NuExtract-2.0-2B,14.7,11.7,16.4,10.6
+NuExtract-2.0-4B,4.7,9.8,2.8,7.6
+LFM2-350M-Extract,9.0,8.7,8.0,5.0

@@ -1,0 +1,36 @@
+# Python and editor state
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+.DS_Store
+.cache/
+
+# Local configuration and secrets
+.env*
+!.env.example
+.modal.toml
+*.pem
+*.key
+*.p12
+*credentials*.json
+*service-account*.json
+
+# Data, raw responses, logs and model weights
+/data/
+/runs/
+/checkpoints/
+wandb/
+*.parquet
+*.jsonl
+*.zip
+*.log
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin

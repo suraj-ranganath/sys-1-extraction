@@ -1,0 +1,19 @@
+[project]
+name = "sys1"
+version = "0.1.0"
+requires-python = ">=3.11,<3.14"
+dependencies = ["httpx>=0.28", "jsonschema>=4.24", "pyarrow>=19", "numpy>=2.1"]
+
+[dependency-groups]
+cloud = [
+    "modal>=1.7.0",
+]
+dev = ["pytest>=8", "ruff>=0.11"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+extend-exclude = ["sys1/vendor"]
+line-length = 100

@@ -1,0 +1,34 @@
+{
+  "e3-real.jsonl": {
+    "examples": 1024,
+    "sha256": "19407696c529f2037823d2245d5047bd680ef02028289b36650323f7e6f22603"
+  },
+  "e4-stage-wide.jsonl": {
+    "examples": 432,
+    "sha256": "cac60c8cb0d2734a545868bb11f7ae07751a0d20cf50c62c4af6f26a1d441e8b"
+  },
+  "e3-correct.jsonl": {
+    "examples": 640,
+    "sha256": "3e35c3100944cc88fe0889ad0587bb0b8ff0d49c31ce3283258962774c6086a7"
+  },
+  "e3-slip9.jsonl": {
+    "examples": 960,
+    "sha256": "715eed4774e4b51fd018f7ab8ca2bc87fb10256aaf6603eefbc808e6ef68bae4"
+  },
+  "e4-nulls.jsonl": {
+    "examples": 560,
+    "sha256": "a4198fc4980ecb54d378732bfb68402c1b18ddec46679362741dab0cd3b6dec0"
+  },
+  "e2-bank.jsonl": {
+    "examples": 960,
+    "sha256": "f39a8bc184fac5a412ad1114e23e37b85bb727093051f7cb6029a21f41eeff74"
+  },
+  "contracts9-v2.jsonl": {
+    "examples": 672,
+    "sha256": "457a6c95c079084104bbc57e8a44383f10ca6127fd65bff493434db44dcbb511"
+  },
+  "sprint9.jsonl": {
+    "examples": 384,
+    "sha256": "d588597e87e8f7430675800b4b69284909d27de1aef4852bc18f6155913bf838"
+  }
+}
