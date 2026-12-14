@@ -1,0 +1,183 @@
+{
+  "protocol": {
+    "panel": "dev",
+    "dataset": "e0a065716e0a3d053f20a59854eaf7f7fbe8499e",
+    "mode": "schema",
+    "requests_sha256": "af40f41e55653e0e3b21805daf95b0f890cc8f6c94312a9902eb20997ac7c2f6",
+    "vllm": "0.29.0",
+    "gpu": "RTX-PRO-6000",
+    "max_tokens": 2048,
+    "runner_sha256": "06c06d3e2e4a3a56f84ea81c8ae05259947a070668b13dff588cd3064927cd0a",
+    "device": "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+  },
+  "runs": {
+    "arith-v2-iid-dev-schema": {
+      "model": "/cache/checkpoints/arith-v2-iid/merged",
+      "revision": "arith-v2-iid",
+      "requests": 98,
+      "mean_s": 1.753252,
+      "p50_s": 1.346235,
+      "p95_s": 4.013741,
+      "schema_valid": 98,
+      "truncated": 0,
+      "by_family": {
+        "call": {
+          "requests": 13,
+          "mean_s": 0.811748,
+          "p50_s": 0.817123,
+          "p95_s": 0.957301
+        },
+        "email": {
+          "requests": 26,
+          "mean_s": 1.184318,
+          "p50_s": 1.193358,
+          "p95_s": 1.362647
+        },
+        "invoice": {
+          "requests": 25,
+          "mean_s": 1.387998,
+          "p50_s": 1.34634,
+          "p95_s": 1.645057
+        },
+        "meeting": {
+          "requests": 14,
+          "mean_s": 4.007357,
+          "p50_s": 3.675419,
+          "p95_s": 7.329863
+        },
+        "statement": {
+          "requests": 20,
+          "mean_s": 1.983539,
+          "p50_s": 2.005584,
+          "p95_s": 2.20567
+        }
+      }
+    },
+    "e2-scale9-dev-schema": {
+      "model": "/cache/checkpoints/e2-scale9/merged",
+      "revision": "e2-scale9",
+      "requests": 98,
+      "mean_s": 1.950811,
+      "p50_s": 1.525743,
+      "p95_s": 4.27083,
+      "schema_valid": 98,
+      "truncated": 0,
+      "by_family": {
+        "call": {
+          "requests": 13,
+          "mean_s": 0.928403,
+          "p50_s": 0.92111,
+          "p95_s": 1.080163
+        },
+        "email": {
+          "requests": 26,
+          "mean_s": 1.332083,
+          "p50_s": 1.345985,
+          "p95_s": 1.531999
+        },
+        "invoice": {
+          "requests": 25,
+          "mean_s": 1.603202,
+          "p50_s": 1.540665,
+          "p95_s": 1.877356
+        },
+        "meeting": {
+          "requests": 14,
+          "mean_s": 4.280804,
+          "p50_s": 3.670405,
+          "p95_s": 7.401845
+        },
+        "statement": {
+          "requests": 20,
+          "mean_s": 2.223237,
+          "p50_s": 2.220177,
+          "p95_s": 2.45226
+        }
+      }
+    },
+    "e2-l4-wide-dev-schema": {
+      "model": "/cache/checkpoints/e2-l4-wide/merged",
+      "revision": "e2-l4-wide",
+      "requests": 98,
+      "mean_s": 1.241379,
+      "p50_s": 0.985143,
+      "p95_s": 2.679313,
+      "schema_valid": 98,
+      "truncated": 0,
+      "by_family": {
+        "call": {
+          "requests": 13,
+          "mean_s": 0.584723,
+          "p50_s": 0.589542,
+          "p95_s": 0.680378
+        },
+        "email": {
+          "requests": 26,
+          "mean_s": 0.856689,
+          "p50_s": 0.851063,
+          "p95_s": 0.987164
+        },
+        "invoice": {
+          "requests": 25,
+          "mean_s": 1.017901,
+          "p50_s": 0.987662,
+          "p95_s": 1.212468
+        },
+        "meeting": {
+          "requests": 14,
+          "mean_s": 2.652549,
+          "p50_s": 2.512554,
+          "p95_s": 4.528937
+        },
+        "statement": {
+          "requests": 20,
+          "mean_s": 1.459829,
+          "p50_s": 1.473039,
+          "p95_s": 1.622503
+        }
+      }
+    },
+    "e2-sprint9-dev-schema": {
+      "model": "/cache/checkpoints/e2-sprint9/merged",
+      "revision": "e2-sprint9",
+      "requests": 98,
+      "mean_s": 1.903653,
+      "p50_s": 1.508482,
+      "p95_s": 4.267505,
+      "schema_valid": 98,
+      "truncated": 0,
+      "by_family": {
+        "call": {
+          "requests": 13,
+          "mean_s": 0.927942,
+          "p50_s": 0.9239,
+          "p95_s": 1.062038
+        },
+        "email": {
+          "requests": 26,
+          "mean_s": 1.323689,
+          "p50_s": 1.306639,
+          "p95_s": 1.532748
+        },
+        "invoice": {
+          "requests": 25,
+          "mean_s": 1.552918,
+          "p50_s": 1.509079,
+          "p95_s": 1.851515
+        },
+        "meeting": {
+          "requests": 14,
+          "mean_s": 4.064795,
+          "p50_s": 3.563017,
+          "p95_s": 6.730018
+        },
+        "statement": {
+          "requests": 20,
+          "mean_s": 2.217437,
+          "p50_s": 2.196257,
+          "p95_s": 2.45532
+        }
+      }
+    }
+  }
+}
