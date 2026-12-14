@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 390" role="img" aria-labelledby="title desc">
+<title id="title">Mean seconds per request by document type</title>
+<desc id="desc">The 4B model took less time in every category. Meeting transcripts took longest for both models.</desc>
+<rect width="900" height="390" rx="16" fill="#f7f9fc"/>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="15" fill="#14243b">
+<text x="28" y="39" font-size="21" font-weight="700">Mean seconds per request</text>
+<rect x="681" y="27" width="24" height="10" rx="3" fill="#007d70"/>
+<text x="713" y="39" font-size="17" font-weight="700">4B</text>
+<rect x="774" y="27" width="24" height="10" rx="3" fill="#4349ac"/>
+<text x="806" y="39" font-size="17" font-weight="700">9B</text>
+<path d="M224 69 V349" stroke="#d4deea" stroke-width="1"/>
+<text x="224" y="373" fill="#475d76" text-anchor="middle">0 s</text>
+<path d="M364 69 V349" stroke="#d4deea" stroke-width="1"/>
+<text x="364" y="373" fill="#475d76" text-anchor="middle">1 s</text>
+<path d="M504 69 V349" stroke="#d4deea" stroke-width="1"/>
+<text x="504" y="373" fill="#475d76" text-anchor="middle">2 s</text>
+<path d="M644 69 V349" stroke="#d4deea" stroke-width="1"/>
+<text x="644" y="373" fill="#475d76" text-anchor="middle">3 s</text>
+<path d="M784 69 V349" stroke="#d4deea" stroke-width="1"/>
+<text x="784" y="373" fill="#475d76" text-anchor="middle">4 s</text>
+<text x="28" y="99" font-size="16" font-weight="600">Phone calls</text>
+<text x="194" y="99" text-anchor="end" fill="#475d76">× 13</text>
+<rect x="224" y="78" width="81.86" height="12" rx="3" fill="#007d70"/>
+<text x="313.86" y="89" fill="#007d70" font-weight="600">0.58</text>
+<rect x="224" y="96" width="129.91" height="12" rx="3" fill="#4349ac"/>
+<text x="361.91" y="107" fill="#4349ac" font-weight="600">0.93</text>
+<text x="28" y="157" font-size="16" font-weight="600">Email threads</text>
+<text x="194" y="157" text-anchor="end" fill="#475d76">× 26</text>
+<rect x="224" y="136" width="119.94" height="12" rx="3" fill="#007d70"/>
+<text x="351.94" y="147" fill="#007d70" font-weight="600">0.86</text>
+<rect x="224" y="154" width="185.32" height="12" rx="3" fill="#4349ac"/>
+<text x="417.32" y="165" fill="#4349ac" font-weight="600">1.32</text>
+<text x="28" y="215" font-size="16" font-weight="600">GST invoices</text>
+<text x="194" y="215" text-anchor="end" fill="#475d76">× 25</text>
+<rect x="224" y="194" width="142.51" height="12" rx="3" fill="#007d70"/>
+<text x="374.51" y="205" fill="#007d70" font-weight="600">1.02</text>
+<rect x="224" y="212" width="217.41" height="12" rx="3" fill="#4349ac"/>
+<text x="449.41" y="223" fill="#4349ac" font-weight="600">1.55</text>
+<text x="28" y="273" font-size="16" font-weight="600">Bank statements</text>
+<text x="194" y="273" text-anchor="end" fill="#475d76">× 20</text>
+<rect x="224" y="252" width="204.38" height="12" rx="3" fill="#007d70"/>
+<text x="436.38" y="263" fill="#007d70" font-weight="600">1.46</text>
+<rect x="224" y="270" width="310.44" height="12" rx="3" fill="#4349ac"/>
+<text x="542.44" y="281" fill="#4349ac" font-weight="600">2.22</text>
+<text x="28" y="331" font-size="16" font-weight="600">Meetings</text>
+<text x="194" y="331" text-anchor="end" fill="#475d76">× 14</text>
+<rect x="224" y="310" width="371.36" height="12" rx="3" fill="#007d70"/>
+<text x="603.36" y="321" fill="#007d70" font-weight="600">2.65</text>
+<rect x="224" y="328" width="569.07" height="12" rx="3" fill="#4349ac"/>
+<text x="801.07" y="339" fill="#4349ac" font-weight="600">4.06</text>
+</g>
+</svg>
